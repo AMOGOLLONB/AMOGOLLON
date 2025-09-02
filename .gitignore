@@ -1,2 +1,4 @@
 Reportes_Excel/ 
 Reportes_PDF/ 
+__pycache__
+*.pyc

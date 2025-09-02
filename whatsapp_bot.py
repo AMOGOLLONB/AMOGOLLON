@@ -1,5 +1,6 @@
 from flask import Flask, request
 import os
+from config.database import TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_PHONE_NUMBER
 
 app = Flask(__name__)
 
